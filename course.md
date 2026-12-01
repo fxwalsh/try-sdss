@@ -1,3 +1,3 @@
 Try Software Development and Sports Science
 
-Explore how a light sensor can time a race, then program a Grove Beginner Kit to greet you by name on its OLED display.
+Explore how a light sensor can time a race, then use a Grove Beginner Kit to measure your reaction to a starting cue and display your time on a web scoreboard.
