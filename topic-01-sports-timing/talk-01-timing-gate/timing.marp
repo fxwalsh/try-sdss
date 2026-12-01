@@ -1,0 +1,65 @@
+---
+marp: true
+theme: default
+paginate: true
+---
+
+# How does a timing gate count a lap?
+
+One runner. One gate. Three crossings.
+
+What can we tell a coach about the two laps between them?
+
+---
+
+# Build a model of the finish line
+
+Imagine a runner passing between a lamp and a light sensor at the finish line. The runner casts a shadow.
+
+On the Grove board, a hand passing over the light sensor can stand in for the runner. The Arduino sends light readings to a browser.
+
+**Predict** what the readings will do as the hand approaches, pauses, then moves away.
+
+---
+
+# Find the crossings
+
+| Time (s) | 0.0 | 0.1 | 0.2 | 0.3 | 0.4 | 0.5 |
+|---|---:|---:|---:|---:|---:|---:|
+| Light reading | 810 | 790 | 220 | 205 | 230 | 800 |
+
+Suppose any reading below 400 means the gate is shaded.
+
+How many shaded readings can you see? How many hands passed the sensor?
+
+---
+
+# Remember the previous reading
+
+The three shaded readings belong to **one crossing**.
+
+1. When the gate changes from clear to shaded, record the time.
+2. While it stays shaded, keep waiting.
+3. When it clears, the gate is ready for the next crossing.
+
+At 0.2 seconds, the first shaded sample tells us the hand has arrived. The hand could have arrived any time since the previous sample.
+
+---
+
+# Turn crossings into lap times
+
+| Crossing | Clock (s) | What happened? |
+|---|---:|---|
+| First | 2.0 | Runner starts at the gate |
+| Second | 14.5 | Lap 1 took 12.5 s |
+| Third | 26.0 | Lap 2 took 11.5 s |
+
+The second lap was **1.0 second quicker** over the same distance. What else would you need to know to explain why?
+
+---
+
+# Your challenge
+
+Write a lap counter for a model race. Give it a sequence of light readings and check each split against the clock.
+
+Then change one reading. Can a brief flicker make your program report a lap that never happened?
