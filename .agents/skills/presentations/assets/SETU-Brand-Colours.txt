@@ -1,0 +1,21 @@
+SETU OFFICIAL BRAND COLOURS
+
+PRIMARY
+Primary
+CMYK: C77 M60 Y44 K25
+RGB: 67 84 101
+HEX: #435465
+Pantone: 7547
+Tints: 85% #5F6E7C | 50% #A1AAB2 | 15% #E3E5E8
+
+SECONDARY COLOURS
+Sunset Red      CMYK 0 84 58 0     RGB 231 71 81    #E74751    Tints: 80% #EC6C74 | 50% #F3A3A8 | 20% #FADADC
+Clover Pink     CMYK 37 81 0 0     RGB 167 82 160   #A752A0    Tints: 80% #B975B3 | 50% #D3A8D0 | 20% #EDDCEC
+Heather Purple  CMYK 73 73 0 0     RGB 95 90 168    #5F5AA8    Tints: 80% #7F7BB9 | 50% #AFACD4 | 20% #DFDEEE
+Grass Green     CMYK 69 4 68 0     RGB 78 180 125   #4EB47D    Tints: 80% #71C397 | 50% #A6DABE | 20% #DCF0E5
+Sunrise Yellow  CMYK 1 22 83 0     RGB 252 202 58   #FCCA3A    Tints: 80% #FDD561 | 50% #FEE49C | 20% #FEF4D8
+Suir Blue       CMYK 64 0 0 0      RGB 42 197 244   #2AC5F4    Tints: 80% #55D1F6 | 50% #94E2FA | 20% #D4F3FD
+Barrow Blue     CMYK 99 64 0 0     RGB 0 98 175     #0062AF    Tints: 80% #3381BF | 50% #80B0D7 | 20% #CCE0EF
+Sea Green       CMYK 78 28 50 5    RGB 55 139 132   #378B84    Tints: 80% #5FA29D | 50% #9BC5C2 | 20% #D7E8E6
+
+The component library uses Primary for main text/titles, Suir Blue and Sea Green as the main functional accents, Sunset Red for warnings/errors, and the wider secondary palette for differentiation where useful.
