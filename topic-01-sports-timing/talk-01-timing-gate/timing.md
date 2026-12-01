@@ -1,3 +1,3 @@
-How does a timing gate count a lap?
+Measuring sport with devices
 
-Use a hand passing over a light sensor to explore how software spots a crossing and how a coach reads a split time.
+Try a starting light, a reaction button and a model finish line. Explore how the Grove kit can prototype the measurements that coaches see on a scoreboard.

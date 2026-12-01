@@ -4,6 +4,75 @@ theme: default
 paginate: true
 ---
 
+# Measuring sport with devices
+
+A sprinter sees the starting light, pushes off and crosses the finish line.
+
+**Which two moments would you time to measure the start reaction? Which two would you time to measure a lap?**
+
+---
+
+# Why start with a Grove kit?
+
+Build a reaction timer on the desk. The LED gives the cue, the button detects a press and the OLED shows the time. The parts are already connected, so you can test the idea in a few minutes.
+
+Now swap the light for a beep. The same button and clock let you try a different sports science question.
+
+**If we put this on a wrist, what might change?** Try reaching for a button, then resting a finger on it. Would you expect the same time?
+
+---
+
+# From the desk to the training ground
+
+| Device used in sport | An idea we could prototype first |
+|---|---|
+| **Brower TCi** records the moment a runner breaks a light beam. | Pass a hand over the Grove light sensor. Can software count one crossing even if the hand lingers? |
+| **BlazePod** measures the time from a pod lighting up to an athlete tapping it. | Light the Grove LED and time a button press. Where should we put the button for a fair comparison? |
+
+[Brower timing gates](https://www.browertiming.com/sprint-timing-gates) · [BlazePod app manual, p. 12](https://www.performbetter.com/CMS/Site-2/Published/Images/UserManualBlazePod.pdf#page=12)
+
+---
+
+# What changes when you wear the sensor?
+
+The **Polar H10** is a chest strap. It picks up the heart’s electrical activity and can send heart-rate data to a sports watch or training app.
+
+Imagine designing a running wearable. On the desk, we could send a sample heart-rate value to our display. For the next prototype, we’d need a suitable sensor and a way to keep it in contact with the skin as the runner moves.
+
+**What would you test on a moving runner that you couldn’t test on the desk?**
+
+[Polar H10 user manual](https://support.polar.com/e_manuals/h10-heart-rate-sensor/polar-h10-user-manual-english/introduction.htm)
+
+---
+
+# How quickly did you respond?
+
+Press and release the Grove button to get ready. After a variable wait, the LED lights. Press again as soon as you see it.
+
+| Event | Time on the Arduino clock |
+|---|---:|
+| LED lights | 4,000 ms |
+| Button press detected | 4,284 ms |
+
+**4,284 − 4,000 = 284 ms**, just over a quarter of a second. That interval includes seeing the cue **and moving your finger**. A press during the wait is a false start.
+
+---
+
+# Was the light or the beep quicker?
+
+In Lab 1, the Arduino sends your name, cue and time to the browser. Imagine these rows on the scoreboard:
+
+| Athlete | Cue | Trial 1 | Trial 2 | Trial 3 |
+|---|---|---:|---:|---:|
+| Aoife | Light | 284 ms | 261 ms | 275 ms |
+| Aoife | Sound | 245 ms | 280 ms | 271 ms |
+
+The beep produced the fastest single press. Did it win every trial?
+
+Try both cues with the same hand and finger position. Have your partner try the cues in reverse order. Why might practice affect the result?
+
+---
+
 # How does a timing gate count a lap?
 
 One runner. One gate. Three crossings.
@@ -16,7 +85,7 @@ What can we tell a coach about the two laps between them?
 
 Imagine a runner passing between a lamp and a light sensor at the finish line. The runner casts a shadow.
 
-On the Grove board, a hand passing over the light sensor can stand in for the runner. The Arduino sends light readings to a browser.
+On the Grove board, a hand passing over the light sensor can stand in for the runner. In Lab 2, Python replays a set of light readings so every pair can investigate the same race.
 
 **Predict** what the readings will do as the hand approaches, pauses, then moves away.
 
@@ -58,7 +127,7 @@ The second lap was **1.0 second quicker** over the same distance. What else woul
 
 ---
 
-# Your challenge
+# Your Python challenge
 
 Write a lap counter for a model race. Give it a sequence of light readings and check each split against the clock.
 
