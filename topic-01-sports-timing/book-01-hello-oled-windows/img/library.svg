@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="186" viewBox="0 0 790 186" font-family="Segoe UI, sans-serif">
+<rect width="790" height="186" rx="12" fill="#ecf5f4"/>
+<text x="26" y="39" fill="#12394a" font-size="17" font-weight="bold">LIBRARY MANAGER · WHAT TO LOOK FOR</text>
+<text x="26" y="89" fill="#12394a" font-size="21">Search for U8g2</text>
+<rect x="477" y="59" width="285" height="45" rx="7" fill="#086965"/>
+<text x="497" y="89" fill="white" font-size="21">U8g2 by oliver</text>
+<text x="26" y="149" fill="#12394a" font-size="21">Click Install and wait for the status</text>
+<rect x="477" y="119" width="285" height="45" rx="7" fill="#086965"/>
+<text x="497" y="149" fill="white" font-size="21">✓ Installed</text>
+</svg>
