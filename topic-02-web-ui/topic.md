@@ -1,6 +1,7 @@
 ---
 icon:
   type: gg:website
+  color: mediumseagreen
 ---
 
 Web UI

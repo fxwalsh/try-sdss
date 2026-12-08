@@ -1,6 +1,7 @@
 ---
 icon:
   type: mdi:code-block-tags
+  color: darkgoldenrod
 ---
 
 Web Design

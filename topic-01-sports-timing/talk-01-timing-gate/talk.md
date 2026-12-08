@@ -1,6 +1,7 @@
 ---
 icon:
   type: famicons:barbell
+  color: darkgoldenrod
 ---
 
 Measuring Performance
