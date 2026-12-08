@@ -1,7 +1,7 @@
 ---
 icon:
   type: carbon:chart-performance
-  color: mediumseagreen
+  color: darkseagreen
 ---
 
 Devices and Sensors
