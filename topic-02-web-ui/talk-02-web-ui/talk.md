@@ -4,7 +4,7 @@ icon:
   color: darkgoldenrod
 ---
 
-Web Design
+Web Development
 
 Creating a website with HTML, CSS, & JavaScript
 
