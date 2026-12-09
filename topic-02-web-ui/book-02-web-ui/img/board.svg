@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="186" viewBox="0 0 790 186" font-family="Segoe UI, sans-serif">
+<rect width="790" height="186" rx="12" fill="#ecf5f4"/>
+<text x="26" y="39" fill="#12394a" font-size="17" font-weight="bold">ARDUINO IDE · EXAMPLE SETTINGS</text>
+<text x="26" y="89" fill="#12394a" font-size="21">Tools → Board → Arduino AVR Boards</text>
+<rect x="477" y="59" width="285" height="45" rx="7" fill="#086965"/>
+<text x="497" y="89" fill="white" font-size="21">✓ Arduino Uno</text>
+<text x="26" y="149" fill="#12394a" font-size="21">Tools → Port</text>
+<rect x="477" y="119" width="285" height="45" rx="7" fill="#086965"/>
+<text x="497" y="149" fill="white" font-size="21">✓ COM4</text>
+</svg>
